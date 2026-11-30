@@ -62,7 +62,7 @@
 ![](https://github-profile-trophy.vercel.app/?username=jul-fls&theme=discord&no-frame=false&no-bg=false&margin-w=4)
 
 ### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=quote&theme=radical&quote=One%20must%20assume%20that%20there%20will%20be%20lots%20of%20bugs,%20and%20plan%20an%20orderly%20procedure%20for%20snaking%20them%20out.&author=Fred%20Brooks)
+![](https://quotes-github-readme.vercel.app/api?type=quote&theme=radical&quote=A%20user%20interface%20should%20be%20so%20simple%20that%20a%20beginner%20in%20an%20emergency%20can%20understand%20it%20within%2010%20seconds.&author=Ted%20Nelson)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=jul-fls&limit=5&theme=radical&combine_all_yearly_contributions=true)
