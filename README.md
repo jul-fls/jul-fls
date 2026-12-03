@@ -62,7 +62,7 @@
 ![](https://github-profile-trophy.vercel.app/?username=jul-fls&theme=discord&no-frame=false&no-bg=false&margin-w=4)
 
 ### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=quote&theme=radical&quote=Documentation%20is%20a%20love%20letter%20that%20you%20write%20to%20your%20future%20self.&author=Damian%20Conway)
+![](https://quotes-github-readme.vercel.app/api?type=quote&theme=radical&quote=If%20you%20learn%20how%20to%20solve%20problems,%20you%20can%20go%20through%20life%20and%20do%20pretty%20well.&author=Gary%20Kildall)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=jul-fls&limit=5&theme=radical&combine_all_yearly_contributions=true)
