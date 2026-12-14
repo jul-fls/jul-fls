@@ -62,7 +62,7 @@
 ![](https://github-profile-trophy.vercel.app/?username=jul-fls&theme=discord&no-frame=false&no-bg=false&margin-w=4)
 
 ### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=quote&theme=radical&quote=Conceptual%20integrity%20is%20the%20most%20important%20consideration%20in%20system%20design.%20It%20is%20better%20to%20have%20a%20system%20omit%20certain%20anomalous%20features%20and%20improvements,%20but%20to%20reflect%20one%20set%20of%20design%20ideas,%20than%20to%20have%20one%20that%20contains%20many%20good%20but%20independent%20and%20uncoordinated%20ideas.&author=Fred%20Brooks)
+![](https://quotes-github-readme.vercel.app/api?type=quote&theme=radical&quote=It%20should%20be%20noted%20that%20no%20ethically-trained%20software%20engineer%20would%20ever%20consent%20to%20write%20a%20DestroyBaghdad%20procedure.%20Basic%20professional%20ethics%20would%20instead%20require%20him%20to%20write%20a%20DestroyCity%20procedure,%20to%20which%20Baghdad%20could%20be%20given%20as%20a%20parameter.&author=Nathaniel%20Borenstein)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=jul-fls&limit=5&theme=radical&combine_all_yearly_contributions=true)
