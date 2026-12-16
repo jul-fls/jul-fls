@@ -62,7 +62,7 @@
 ![](https://github-profile-trophy.vercel.app/?username=jul-fls&theme=discord&no-frame=false&no-bg=false&margin-w=4)
 
 ### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=quote&theme=radical&quote=The%20proper%20use%20of%20comments%20is%20to%20compensate%20for%20our%20failure%20to%20express%20ourself%20in%20code.&author=Robert%20C.%20Martin)
+![](https://quotes-github-readme.vercel.app/api?type=quote&theme=radical&quote=Various%20studies%20indicate%20that%20the%20optimal%20team%20size%20is%20between%202%20and%205,%20with%203%20being%20the%20mode.%20With%20more%20than%205%20team%20members,%20team%20management%20begins%20to%20dominate%20the%20work.&author=Daniel%20T.%20Barry)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=jul-fls&limit=5&theme=radical&combine_all_yearly_contributions=true)
