@@ -62,7 +62,7 @@
 ![](https://github-profile-trophy.vercel.app/?username=jul-fls&theme=discord&no-frame=false&no-bg=false&margin-w=4)
 
 ### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=quote&theme=radical&quote=Various%20studies%20indicate%20that%20the%20optimal%20team%20size%20is%20between%202%20and%205,%20with%203%20being%20the%20mode.%20With%20more%20than%205%20team%20members,%20team%20management%20begins%20to%20dominate%20the%20work.&author=Daniel%20T.%20Barry)
+![](https://quotes-github-readme.vercel.app/api?type=quote&theme=radical&quote=If%20you%20can%20get%20today%E2%80%99s%20work%20done%20today,%20but%20you%20do%20it%20in%20such%20a%20way%20that%20you%20can%E2%80%99t%20possibly%20get%20tomorrow%E2%80%99s%20work%20done%20tomorrow,%20then%20you%20lose.&author=Martin%20Fowler)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=jul-fls&limit=5&theme=radical&combine_all_yearly_contributions=true)
