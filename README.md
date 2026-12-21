@@ -62,7 +62,7 @@
 ![](https://github-profile-trophy.vercel.app/?username=jul-fls&theme=discord&no-frame=false&no-bg=false&margin-w=4)
 
 ### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=quote&theme=radical&quote=When%20a%20task%20cannot%20be%20partitioned%20because%20of%20sequential%20constraints,%20the%20application%20of%20more%20effort%20has%20no%20effect%20on%20the%20schedule.%20The%20bearing%20of%20a%20child%20takes%20nine%20months,%20no%20matter%20how%20many%20women%20are%20assigned.&author=Fred%20Brooks)
+![](https://quotes-github-readme.vercel.app/api?type=quote&theme=radical&quote=We%20should%20forget%20about%20small%20efficiencies,%20say%20about%2097%25%20of%20the%20time:%20premature%20optimization%20is%20the%20root%20of%20all%20evil.%20Yet%20we%20should%20not%20pass%20up%20our%20opportunities%20in%20that%20critical%203%25.&author=Donald%20Knuth)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=jul-fls&limit=5&theme=radical&combine_all_yearly_contributions=true)
