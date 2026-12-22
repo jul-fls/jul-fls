@@ -62,7 +62,7 @@
 ![](https://github-profile-trophy.vercel.app/?username=jul-fls&theme=discord&no-frame=false&no-bg=false&margin-w=4)
 
 ### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=quote&theme=radical&quote=We%20should%20forget%20about%20small%20efficiencies,%20say%20about%2097%25%20of%20the%20time:%20premature%20optimization%20is%20the%20root%20of%20all%20evil.%20Yet%20we%20should%20not%20pass%20up%20our%20opportunities%20in%20that%20critical%203%25.&author=Donald%20Knuth)
+![](https://quotes-github-readme.vercel.app/api?type=quote&theme=radical&quote=In%20science%20if%20you%20know%20what%20you%20are%20doing%20you%20should%20not%20be%20doing%20it.%20In%20engineering%20if%20you%20do%20not%20know%20what%20you%20are%20doing%20you%20should%20not%20be%20doing%20it.&author=Richard%20Hamming)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=jul-fls&limit=5&theme=radical&combine_all_yearly_contributions=true)
