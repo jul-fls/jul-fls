@@ -62,7 +62,7 @@
 ![](https://github-profile-trophy.vercel.app/?username=jul-fls&theme=discord&no-frame=false&no-bg=false&margin-w=4)
 
 ### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=quote&theme=radical&quote=In%201971%20when%20I%20joined%20the%20staff%20of%20the%20MIT%20Artificial%20Intelligence%20lab,%20all%20of%20us%20who%20helped%20develop%20the%20operating%20system%20software,%20we%20called%20ourselves%20hackers.%20We%20were%20not%20breaking%20any%20laws,%20at%20least%20not%20in%20doing%20the%20hacking%20we%20were%20paid%20to%20do.%20We%20were%20developing%20software%20and%20we%20were%20having%20fun.%20Hacking%20refers%20to%20the%20spirit%20of%20fun%20in%20which%20we%20were%20developing%20software.&author=Richard%20Stallman)
+![](https://quotes-github-readme.vercel.app/api?type=quote&theme=radical&quote=It%E2%80%99s%20all%20talk%20until%20the%20code%20runs.&author=Ward%20Cunningham)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=jul-fls&limit=5&theme=radical&combine_all_yearly_contributions=true)
